@@ -1,0 +1,19 @@
+{
+  "signed": {
+    "_type": "snapshot",
+    "spec_version": "1.0.0",
+    "expires": "2027-12-31T21:30:13Z",
+    "version": 1798752613,
+    "meta": {
+      "targets.json": {
+        "version": 1798752613
+      }
+    }
+  },
+  "signatures": [
+    {
+      "keyid": "435e39dfd73c74c5a55817125d31ac2586eb8e5eec12474a14313d2603097d94",
+      "sig": "168ef0f73894f5d176fe054428b478b3ec443cf71b8e6ab64d0f2dc957c5ff0d03f1a493005e294c858c6b384d5e18cfe3703ac4c7dcd58e2791ce5a743b8200"
+    }
+  ]
+}
